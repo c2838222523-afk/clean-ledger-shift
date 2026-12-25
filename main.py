@@ -6,7 +6,7 @@ ENTRY = 'Messy Lines to Clean Ledger, which sells: Messy bank-statement lines tu
 
 def main() -> None:
     assert ENTRY.strip() == ENTRY and ENTRY
-    assert 1 <= len(ENTRY) + 1 <= 1000, len(ENTRY)
+    assert 1 <= len(ENTRY) + 1 <= 1000, len(ENTRY)  # +1 for trailing newline, gate counts it
     assert '91 out of 100, good work' in ENTRY
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
